@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("=== FixedList DEMO ===");
+        System.out.println("=== FixedList ===");
 
         FixedList<Integer> numbers = new FixedList<>(3);
         numbers.add(10);
